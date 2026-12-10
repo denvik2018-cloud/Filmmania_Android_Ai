@@ -109,7 +109,7 @@ fun FilmManiaApp() {
             SettingItem("Формат", "9:16")
             SettingItem("Качество", "1080p")
             SettingItem("Частота кадров", "60 FPS")
-            SettingItem("Длительность", "До 30 секунд")
+            SettingItem("Длительность", "До 300 секунд")
 
             Spacer(modifier = Modifier.weight(1f))
 
